@@ -1,0 +1,17 @@
+{
+  "name": "llm-multimodal-vision-pdf-ocr",
+  "displayName": "Multimodal Document, Chart, and PDF Extraction Pipelines (Pipeline trích xuất tài liệu đa phương thức, biểu đồ và PDF)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-multimodal-vision-pdf-ocr",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Multimodal Document, Chart, and PDF Extraction Pipelines | Pipeline trích xuất tài liệu đa phương thức, biểu đồ và PDF - Trích xuất dữ liệu có cấu trúc từ PDF phức tạp, biểu mẫu scan",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-multimodal-vision-pdf-ocr (Pipeline trích xuất tài liệu đa phương thức, biểu đồ và PDF) to my current task",
+    "Validate inputs and checklist for llm-multimodal-vision-pdf-ocr"
+  ]
+}
